@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السيرة الذاتية - هشام عبداللطيف المجمر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- Controls -->
+  <div class="button-container no-print" id="controls">
+    <button class="btn" id="toggle-lang" aria-label="تبديل اللغة">EN</button>
+    <button class="btn" id="toggle-theme" aria-label="تبديل الوضع">🌙</button>
+    <button class="btn" id="print-btn"><i class="fas fa-print"></i> <span data-i18n="print">طباعة</span></button>
+    <button class="btn" id="save-pdf"><i class="fas fa-file-pdf"></i> <span data-i18n="save_pdf">حفظ PDF</span></button>
+  </div>
+
+  <!-- CV Container -->
+  <div class="cv-container">
+    <div class="header">
+      <h1 data-i18n="name">هشام عبداللطيف المجمر</h1>
+      <h2 data-i18n="title">مهندس تقنية معلومات - مطور برمجيات</h2>
+      <p data-i18n="summary">مهندس تقنية معلومات أمتلك إمكانيات في تصميم وتطوير وصيانة أنظمة تكنولوجيا المعلومات. لدي خلفية في تحليل الأنظمة، إدارة الشبكات، وأمن المعلومات.</p>
+      <div class="header-badges">
+        <span class="badge" data-i18n="badge_it">مهندس IT</span>
+        <span class="badge" data-i18n="badge_dev">مطور برمجيات</span>
+        <span class="badge" data-i18n="badge_db">قواعد بيانات</span>
+        <span class="badge" data-i18n="badge_ai">ذكاء اصطناعي</span>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="left-column">
+        <div class="contact-info">
+          <h3 data-i18n="contact">معلومات التواصل</h3>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+967773988932" style="text-decoration: none; color: inherit;"><span>773988932</span></a> | <span>779254189</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:hshamalmojamr53@gmail.com" style="text-decoration: none; color: inherit;"><span>hshamalmojamr53@gmail.com</span></a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-globe"></i>
+            <a href="https://www.hishamalmojamer.com" target="_blank" style="text-decoration: none; color: inherit;"><span>www.hishamalmojamer.com</span></a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span data-i18n="address">Sanaa, Bait Boes</span>
+          </div>
+        </div>
+
+        <div class="skills">
+          <h3 data-i18n="tech_skills">المهارات التقنية والبرمجية</h3>
+          <div class="skill-item">
+            <i class="fas fa-laptop-code"></i>
+            <div>
+              <span data-i18n="skill_frontend">تطوير الواجهات: React.js, Tailwind CSS</span>
+              <div class="skill-level"><div class="skill-value progress-95"></div></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-server"></i>
+            <div>
+              <span data-i18n="skill_backend">تطوير الخلفية: Node.js, C#, Python</span>
+              <div class="skill-level"><div class="skill-value progress-90"></div></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-mobile-alt"></i>
+            <div>
+              <span data-i18n="skill_mobile">تطبيقات الجوال: Flutter</span>
+              <div class="skill-level"><div class="skill-value progress-90"></div></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-database"></i>
+            <div>
+              <span data-i18n="skill_db">قواعد البيانات: SQL Server, Oracle, NoSQL</span>
+              <div class="skill-level"><div class="skill-value progress-90"></div></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-brain"></i>
+            <div>
+              <span data-i18n="skill_ai">الذكاء الاصطناعي: NLP, Machine Learning</span>
+              <div class="skill-level"><div class="skill-value progress-85"></div></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-tools"></i>
+            <div>
+              <span data-i18n="skill_tools">الأدوات: Git, Docker, Nginx, CI/CD</span>
+              <div class="skill-level"><div class="skill-value progress-85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills">
+          <h3 data-i18n="soft_skills">المهارات الشخصية</h3>
+          <div class="skill-item"><i class="fas fa-lightbulb"></i><span data-i18n="soft_creative">الابتكار والإبداع</span></div>
+          <div class="skill-item"><i class="fas fa-chart-line"></i><span data-i18n="soft_decision">التحليل وإتخاذ القرارات</span></div>
+          <div class="skill-item"><i class="fas fa-users"></i><span data-i18n="soft_team">العمل ضمن الفريق</span></div>
+          <div class="skill-item"><i class="fas fa-project-diagram"></i><span data-i18n="soft_pm">التخطيط وإدارة المشاريع</span></div>
+          <div class="skill-item"><i class="fas fa-pen-fancy"></i><span data-i18n="soft_writing">كتابة المحتوى التسويقي</span></div>
+        </div>
+
+        <div class="languages">
+          <h3 data-i18n="languages">اللغات</h3>
+          <div class="language-item">
+            <i class="fas fa-language"></i>
+            <div>
+              <span data-i18n="lang_ar">العربية (اللغة الأم)</span>
+              <div class="skill-level"><div class="skill-value progress-100"></div></div>
+            </div>
+          </div>
+          <div class="language-item">
+            <i class="fas fa-language"></i>
+            <div>
+              <span data-i18n="lang_en">الإنجليزية</span>
+              <div class="skill-level"><div class="skill-value progress-85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="tel:+967773988932" class="social-link" title="اتصال هاتفي"><i class="fas fa-phone"></i></a>
+          <a href="https://www.linkedin.com/in/هشام-المجمر-098222374" class="social-link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/HishamAlmojamer" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://wa.me/779254189" class="social-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="right-column">
+        <div class="section">
+          <h3 data-i18n="profile">الملف الشخصي</h3>
+          <p data-i18n="profile_text">مهندس تقنية معلومات ومطور برمجيات أعمل في تصميم وتطوير حلول تقنية مبتكرة... أسعى دائمًا لمواكبة أحدث التقنيات لتطبيقها في حل المشكلات المعقدة لتحقيق أقصى قيمة للمستخدمين والشركات.</p>
+        </div>
+
+        <div class="section">
+          <h3 data-i18n="experience">الخبرات المهنية</h3>
+          <div class="experience-item">
+            <div class="company" data-i18n="exp0_title">مهندس IT - شركة المنتاب</div>
+            <div class="description">
+              <ul class="achievement-list">
+                <li data-i18n="exp0_a1">إدارة البنية التحتية لتكنولوجيا المعلومات وصيانة الأنظمة</li>
+                <li data-i18n="exp0_a2">تقديم الحلول التقنية المبتكرة وتطوير الأنظمة الداخلية</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="experience-item">
+            <div class="company" data-i18n="exp1_title">مهندس دعم فني - شركة SparkTouch للبرمجيات</div>
+            <div class="description">
+              <ul class="achievement-list">
+                <li data-i18n="exp1_a1">تقديم الدعم الفني للأنظمة البرمجية وحل المشكلات التقنية</li>
+                <li data-i18n="exp1_a2">تحليل وتطوير أداء الأنظمة لتحسين كفاءتها وموثوقيتها</li>
+                <li data-i18n="exp1_a3">تطوير وإعداد تقارير أداء مفصلة لأنظمة الشركة</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="experience-item">
+            <div class="company" data-i18n="exp2_title">متدرب في قسم IT - كاك بنك</div>
+            <div class="description">
+              <ul class="achievement-list">
+                <li data-i18n="exp2_a1">اكتساب خبرة عملية في إدارة البنية التحتية لتكنولوجيا المعلومات</li>
+                <li data-i18n="exp2_a2">التدرب في أمن المعلومات وتطوير الانظمة والتطبيقات</li>
+                <li data-i18n="exp2_a3">التدرب على إدارة الشبكات والخوادم</li>
+                <li data-i18n="exp2_a4">التدرب في إدارة المخاطر والانتشال من الكوارث</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="experience-item">
+            <div class="company" data-i18n="exp3_title">كاتب محتوى تسويقي حر</div>
+            <div class="description">
+              <ul class="achievement-list">
+                <li data-i18n="exp3_a1">كتابة محتوى فعال</li>
+                <li data-i18n="exp3_a2">التدرب على أنظمة الشركات التقنية</li>
+                <li data-i18n="exp3_a3">متدرب على نظام يمن سوفت Onex Pro</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3 data-i18n="projects">أبرز المشاريع والابتكارات التقنية</h3>
+          <div class="project-item">
+            <div class="company" data-i18n="proj1">نموذج ذكاء اصطناعي AI للمحادثة ومساعد ذكي</div>
+          </div>
+          <div class="project-item">
+            <div class="company" data-i18n="proj2">موقع إدارة ومشاركة المشاريع</div>
+            <div class="description">
+              <p data-i18n="proj2_desc">منصة ويب لإدارة المشاريع البرمجية والتعاون بين فرق التطوير مزودة بأدوات تتبع وتقارير.</p>
+            </div>
+          </div>
+          <div class="project-item">
+            <div class="company" data-i18n="proj3">نظام Web إدارة المخازن مدعوم بالذكاء الاصطناعي</div>
+            <div class="description">
+              <p data-i18n="proj3_desc">نظام لإدارة المخازن مع تنبؤات بالطلب بخوارزميات الذكاء الاصطناعي.</p>
+            </div>
+          </div>
+          <div class="project-item">
+            <div class="company" data-i18n="proj4">نظام إدارة المستشفيات (HMIS)</div>
+            <div class="description">
+              <p data-i18n="proj4_desc">نظام ويب متكامل لإدارة سجلات المرضى والمواعيد والفوترة الطبية.</p>
+            </div>
+          </div>
+          <div class="project-item">
+            <div class="company" data-i18n="proj5">منصة توظيف الكترونية (Web-Job)</div>
+            <div class="description">
+              <p data-i18n="proj5_desc">بوابة لربط أصحاب العمل بالباحثين عن عمل مع نظام مطابقة ذكي.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">C#</span><span class="tag">Flutter</span><span class="tag">AI</span><span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">MySQL</span><span class="tag">NoSQL</span><span class="tag">PL/SQL</span><span class="tag" data-i18n="web_dev">تطوير الويب</span><span class="tag" data-i18n="mobile_dev">تطبيقات الجوال</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3 data-i18n="education">التعليم</h3>
+          <div class="education-item">
+            <div class="degree" data-i18n="edu1">خريج بكالوريوس تقنية معلومات</div>
+            <div class="company" data-i18n="edu_school">كلية الحاسوب - جامعة الرازي</div>
+            <div class="degree" data-i18n="edu_grade"></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3 data-i18n="courses">الدورات</h3>
+          <div class="education-item"><div class="company" data-i18n="course1">كتابة المحتوى والتسويق الرقمي</div></div>
+          <div class="education-item"><div class="company" data-i18n="course2">تطوير الذكاء الاصطناعي وتعلم الآلة</div></div>
+          <div class="education-item"><div class="company" data-i18n="course3">إدارة قواعد البيانات Oracle و SQL Server</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
